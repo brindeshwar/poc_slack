@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository has moved.** It is now `services/slack` in
+> [brindeshwar/meeting-hub-poc](https://github.com/brindeshwar/meeting-hub-poc/tree/main/services/slack),
+> with its full history, together with the hub, the Slack bot and the Jira service.
+> This repository is archived (read-only) and no longer maintained.
+
 # ListenLoom Slack Bot
 
 [![CI](https://github.com/brindeshwar/poc_slack/actions/workflows/ci.yml/badge.svg)](https://github.com/brindeshwar/poc_slack/actions/workflows/ci.yml)
